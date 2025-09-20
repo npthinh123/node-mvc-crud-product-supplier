@@ -1,0 +1,78 @@
+<%- include('partials/header') %>
+
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <div class="text-center mb-5">
+            <h1 class="display-4 text-primary">
+                <i class="bi bi-gear-fill me-3"></i>
+                Welcome to Product Supplier Management
+            </h1>
+            <p class="lead text-muted">Efficiently manage your suppliers and products with our modern CRUD system</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card welcome-card h-100">
+                    <div class="card-body text-center d-flex flex-column">
+                        <div class="mb-3">
+                            <i class="bi bi-people-fill text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h5 class="card-title">Supplier Management</h5>
+                        <p class="card-text flex-grow-1">Manage your supplier database with complete contact information including names, addresses, and phone numbers.</p>
+                        <div class="mt-auto">
+                            <a href="/suppliers" class="btn btn-primary btn-lg">
+                                <i class="bi bi-arrow-right-circle me-2"></i>
+                                View Suppliers
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card welcome-card h-100">
+                    <div class="card-body text-center d-flex flex-column">
+                        <div class="mb-3">
+                            <i class="bi bi-box-seam text-info" style="font-size: 3rem;"></i>
+                        </div>
+                        <h5 class="card-title">Product Catalog</h5>
+                        <p class="card-text flex-grow-1">Manage your product inventory with pricing, quantities, and supplier relationships all in one place.</p>
+                        <div class="mt-auto">
+                            <a href="/products" class="btn btn-info btn-lg">
+                                <i class="bi bi-arrow-right-circle me-2"></i>
+                                View Products
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card bg-light">
+                    <div class="card-body">
+                        <div class="row text-center">
+                            <div class="col-md-4">
+                                <i class="bi bi-shield-check text-success" style="font-size: 2rem;"></i>
+                                <h6 class="mt-2">Secure</h6>
+                                <small class="text-muted">Data security & validation</small>
+                            </div>
+                            <div class="col-md-4">
+                                <i class="bi bi-lightning text-warning" style="font-size: 2rem;"></i>
+                                <h6 class="mt-2">Fast</h6>
+                                <small class="text-muted">Quick operations & responses</small>
+                            </div>
+                            <div class="col-md-4">
+                                <i class="bi bi-phone text-primary" style="font-size: 2rem;"></i>
+                                <h6 class="mt-2">Responsive</h6>
+                                <small class="text-muted">Works on all devices</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('partials/footer') %>
